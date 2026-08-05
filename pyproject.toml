@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-rag-codebase"
+version = "0.1.0"
+description = "AST graph + embeddings for natural-language codebase questions"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["requests>=2.28"]
+
+[project.scripts]
+grag = "graphrag.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
